@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WakeMeAt — Privacy Policy &amp; Terms of Use | Kolinlin Labs</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1220;
+        --card: #111b2e;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+        --border: #1e293b;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 24px 16px 48px;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { margin-top: 0; font-size: 1.75rem; }
+    h2 { margin-top: 1.75rem; font-size: 1.2rem; color: var(--accent); }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 0.94rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { color: var(--muted); font-weight: 600; }
+    code {
+      background: rgba(2, 132, 199, 0.12);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>WakeMeAt &mdash; Privacy Policy &amp; Terms of Use</h1>
+    <div class="meta">
+      <strong>Publisher / Developer:</strong> Kolinlin Labs<br />
+      <strong>Package ID:</strong> <code>com.kolinlinlabs.wakemeat</code><br />
+      <strong>Effective Date:</strong> December 8, 2026 &bull; <strong>Version:</strong> 1.0.0<br />
+      <strong>Support Contact:</strong> <a href="mailto:support.kolinlinlabs@gmail.com">support.kolinlinlabs@gmail.com</a>
+    </div>
+
+    <h2>1. Purpose of the Application</h2>
+    <p>
+      <strong>WakeMeAt</strong>, developed and published by <strong>Kolinlin Labs</strong>, is a
+      supplemental commuter alarm that notifies you when your device's on-device GPS estimates you are
+      approaching a chosen distance radius (e.g., 1 km) or estimated arrival time (e.g., 5 minutes) before
+      a transit stop. It is not a turn-by-turn navigation system, emergency alert tool, medical device, or
+      guaranteed safety mechanism.
+    </p>
+
+    <h2>2. Zero Personal Data Collection &amp; On-Device Privacy</h2>
+    <ul>
+      <li><strong>No User Accounts &amp; No Tracking:</strong> WakeMeAt requires no login and collects zero personal identifiers, analytics, crash telemetry, advertising IDs, or server-side location histories.</li>
+      <li><strong>100% On-Device Storage, History &amp; Local ML ETA:</strong> GPS coordinates, local trip history (used for Recent Destinations and on-device ML ETA prediction, clearable anytime in Settings), Favorite stops, active trips, and custom imported ringtones stay strictly on your device. Cloud Auto-Backup and device transfer are explicitly disabled (<code>android:allowBackup="false"</code>, <code>data_extraction_rules.xml</code>, and <code>backup_rules.xml</code>).</li>
+      <li><strong>Optional Map &amp; Search Requests:</strong> Map tiles load directly from <strong>OpenFreeMap</strong> (<code>tiles.openfreemap.org</code>). Optional place searches send only the typed query text to <strong>Photon (Komoot)</strong> or <strong>Nominatim (OpenStreetMap)</strong> and cache results locally on-device.</li>
+    </ul>
+
+    <h2>3. Device Permissions &amp; Why Each Is Requested</h2>
+    <table>
+      <thead>
+        <tr><th>Permission</th><th>Why It Is Needed</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code></td><td>Computes real-time on-device distance and speed-based ETA to your destination stop.</td></tr>
+        <tr><td><code>FOREGROUND_SERVICE_LOCATION</code></td><td>Keeps location tracking running reliably via a persistent status-bar notification while your screen is off.</td></tr>
+        <tr><td><code>POST_NOTIFICATIONS</code></td><td>Shows active trip progress and the high-priority arrival wake-up alert.</td></tr>
+        <tr><td><code>USE_FULL_SCREEN_INTENT</code></td><td>Wakes the screen and shows Snooze / Dismiss controls over your lock screen.</td></tr>
+        <tr><td><code>VIBRATE</code> &amp; <code>MODIFY_AUDIO_SETTINGS</code></td><td>Plays vibration patterns and optional Force Ring alarm volume scaling.</td></tr>
+        <tr><td>Local Audio Picker (<code>OpenDocument</code>)</td><td>Imports a user-selected audio file solely into app-private storage as a custom alarm sound.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>4. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+    <p>
+      WakeMeAt is provided strictly <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> without
+      warranties of any kind. GPS/GNSS loss (tunnels, subways, indoors), dead battery, OS battery killers,
+      revoked permissions, or third-party map data inaccuracies can delay or prevent alerts. You assume sole
+      responsibility for monitoring your commute and personal safety.
+    </p>
+    <p>
+      To the maximum extent permitted by applicable law, <strong>Kolinlin Labs</strong> and its contributors
+      shall not be liable for any direct, indirect, incidental, special, consequential, or punitive damages—including
+      missed stops, extra transit fares, missed appointments, lost wages, personal injury, or data loss—arising
+      out of or relating to your use of WakeMeAt.
+    </p>
+  </main>
+</body>
+</html>
